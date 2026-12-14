@@ -70,7 +70,6 @@ I use GitHub to document my progress, share projects, learn from mistakes and tr
 
 ### 📫 Connect With Me
 
-### 📫 Connect With Me
 
 - GitHub: [@KrupaPatil19](https://github.com/KrupaPatil19)
 - LinkedIn: [Krupa Patil](https://www.linkedin.com/in/krupa-patil-4b785827b/)
