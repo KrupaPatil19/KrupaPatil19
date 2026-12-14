@@ -1,4 +1,4 @@
-## Hi there 👋
+
 # Hey, I'm Krupa Patil! 👋
 
 ### Electronics and Computer Engineering Student | Aspiring Cloud Engineer ☁️
