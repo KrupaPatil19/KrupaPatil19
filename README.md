@@ -5,7 +5,7 @@
 
 I'm a Electronics and Computer Engineering student with a minor in Cloud Computing, interested in building practical solutions and exploring emerging technologies.
 
-Currently focusing on **Cloud Computing, AWS, Linux and Networking**, while exploring **Agentic AI, RAG and Full-Stack Development**.
+Currently focusing on **Cloud Computing, AWS, Linux and Networking**, while exploring **Agentic AI, RAG and LLM.
 
 I believe in learning by building, experimenting, solving problems and documenting the journey.
 
