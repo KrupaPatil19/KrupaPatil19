@@ -44,7 +44,6 @@ Git | GitHub | VS Code
 | [Cloud Engineering Journey](https://github.com/KrupaPatil19/cloud-engineering-journey) | My learning journal towards becoming a Cloud Engineer. |
 | [Linux Basics](https://github.com/KrupaPatil19/Linux-basics) | Linux commands, fundamentals and practical learning. |
 | [PDF RAG Chatbot](https://github.com/KrupaPatil19/pdf-rag-chatbot) | Exploring document-based question answering using RAG. |
-| [News Portal](https://github.com/KrupaPatil19/news-portal) | Web development and deployment project. |
 | [Expense Tracker](https://github.com/KrupaPatil19/Expense-tracker) | Personal finance tracking application. |
 | [Food Damage Detector](https://github.com/KrupaPatil19/Food-Damage-Detector) | Hardware and IoT-based project. |
 
